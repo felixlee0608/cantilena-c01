@@ -8,7 +8,7 @@ playlist is hard-coded; you can load your own local audio files.
 
 ## The showcase video
 
-`assets/cantilena-c01-full-showcase.mp4` is the **full 2:34 web cut** at
+`assets/cantilena-c01-full-showcase.mp4` is the **full 2:36 web cut** at
 1080p with audio — the complete showcase, not a short highlight.
 
 It contains only **short excerpts (~46 seconds each)** of the three
@@ -36,7 +36,7 @@ press **R** to reset the view. There is no idle auto-return.
 ## What is in the repo
 
 - `index.html` — the interactive 3D deck page
-- `assets/cantilena-c01-full-showcase.mp4` — full 2:34, 1080p, with audio
+- `assets/cantilena-c01-full-showcase.mp4` — full 2:36, 1080p, with audio
 - `assets/cantilena-c01-poster.jpg` — poster / social image
 
 ## Local use
