@@ -28,6 +28,11 @@ referenced tracks. These are not complete recordings.
   holder of a recording referenced by the showcase, note that only the
   short excerpts inside the web video are present.
 
+## Interaction
+
+Drag to orbit, scroll to zoom. The camera stays exactly where you leave it;
+press **R** to reset the view. There is no idle auto-return.
+
 ## What is in the repo
 
 - `index.html` — the interactive 3D deck page

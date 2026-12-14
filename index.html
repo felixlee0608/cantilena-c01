@@ -3866,12 +3866,6 @@ function updateCamera(dt, now) {
     cam.tyaw = cam.yaw; cam.tpitch = cam.pitch; cam.tdist = cam.dist;
     if (raw >= 1) introOn = false;
   } else {
-    if (!drag && now - lastInteract > 6500) {
-      const base = DEF.yaw + Math.round((cam.tyaw - DEF.yaw) / TAU) * TAU;
-      cam.tyaw = damp(cam.tyaw, base, 0.85, dt);
-      cam.tpitch = damp(cam.tpitch, DEF.pitch, 0.85, dt);
-      cam.tdist = damp(cam.tdist, DEF.dist, 0.85, dt);
-    }
     cam.yaw = damp(cam.yaw, cam.tyaw, 11, dt);
     cam.pitch = damp(cam.pitch, cam.tpitch, 11, dt);
     cam.dist = damp(cam.dist, cam.tdist, 11, dt);
