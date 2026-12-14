@@ -1,34 +1,38 @@
 # CANTILENA C-01 — Web Demo / 夜歌 C-01 网页演示
 
-Interactive WebGL demo of the fictional **CANTILENA C-01** analog cassette deck
-(Obsidian · Walnut edition). Built as a single self-contained page with a
-small silent 45-second showcase video.
+Interactive WebGL demo of the fictional **CANTILENA C-01** analog cassette
+deck (Obsidian · Walnut edition). The page is a **generic player**: no
+playlist is hard-coded; you can load your own local audio files.
 
 **Demo:** https://felixlee0608.github.io/cantilena-c01/
 
-## ⚠️ Copyrighted audio is not included
+## The showcase video
 
-This repository contains **no copyrighted music and no reference recordings**.
+`assets/cantilena-c01-full-showcase.mp4` is the **full 2:34 web cut** at
+1080p with audio — the complete showcase, not a short highlight.
 
-- The local build contains 41 private reference recordings; they are **not**
-  included here, and the playable reference list has been removed.
-- The 4K showcase film's soundtrack is made of licensed recordings; it is
-  **not** published here and remains local-only.
-- The web showcase video is **silent** — the visuals only, with the audio
-  stripped.
-- The three playlist titles shown in the UI are metadata/placeholders only.
-  The player lets you load **your own local audio files** through the
-  `FILES` panel; nothing you load is uploaded.
+It contains only **short excerpts (~46 seconds each)** of the three
+referenced tracks. These are not complete recordings.
 
-If you are the rights holder of a recording shown in the private local build,
-please note that no recording file is distributed through this repository.
+## Copyright / audio notice
 
-## What is in the demo
+- The 41 private reference recordings in the local build are **not**
+  included in this repository.
+- The full 4K master with the complete mix is **not** included; only the
+  compressed web cut above.
+- No audio-only files (WAV/MP3/FLAC) are distributed.
+- The page's reference tab is empty by design; load your own audio through
+  **MY MUSIC → LOAD LOCAL FILES** or the **FILES** panel. Nothing you load
+  is uploaded.
+- The three titles shown in the demo are metadata only. If you are a rights
+  holder of a recording referenced by the showcase, note that only the
+  short excerpts inside the web video are present.
+
+## What is in the repo
 
 - `index.html` — the interactive 3D deck page
-- `assets/cantilena-c01-silent-demo.mp4` — silent 45s 1080p visual showcase
+- `assets/cantilena-c01-full-showcase.mp4` — full 2:34, 1080p, with audio
 - `assets/cantilena-c01-poster.jpg` — poster / social image
-- `left-playlist.js` — the compact left playlist overlay
 
 ## Local use
 
@@ -37,10 +41,10 @@ python3 -m http.server 8000
 # open http://localhost:8000/
 ```
 
-Load your own audio through **MY MUSIC → LOAD LOCAL FILES** or the **FILES**
-panel. The generated synth tracks shipped with the page are safe to play.
+Load your own audio through **MY MUSIC → LOAD LOCAL FILES** or the
+**FILES** panel. The generated synth tracks shipped with the page are safe
+to play.
 
 ## Credits
 
-Design, 3D direction and build: CANTILENA project.  
-No third-party music is distributed with this repository.
+Design, 3D direction and build: CANTILENA project.
